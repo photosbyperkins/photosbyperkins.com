@@ -8,5 +8,5 @@ numpy==2.4.3
 pillow==12.1.1
 
 # Tests (python -m pytest scripts/ml/tests)
-pytest==9.1.1
+pytest==9.2.0
 onnx==1.23.2
